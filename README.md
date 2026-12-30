@@ -6,7 +6,7 @@ Menú de trucos para el **modo historia**, sin conexión. Es una versión de [Me
 
 ## Instalar
 
-1. Baja `Menyoo-ES-v1.0.0.zip` de [Releases](../../releases/latest) y extráelo entero.
+1. Baja [Menyoo-ES-v1.0.0.zip](https://github.com/jgr-ry/menyo-edited-/raw/main/descargas/Menyoo-ES-v1.0.0.zip) y extráelo entero.
 2. Cierra el juego y abre `Instalar.cmd`.
 3. Pulsa **1** y elige la carpeta del programa con el que abres el juego (no la que tiene los archivos `.rpf`).
 4. Abre el juego y pulsa **F7**, o **RB + cruceta abajo** con el mando.
@@ -18,7 +18,7 @@ La primera vez, el instalador pide permiso para bajar el Menyoo oficial. Hace fa
 Está hecho para [Tequila](https://github.com/recompdev/tequila), en su versión clásica y en la nativa, y sale en su pestaña **Mods**. Hay dos formas de ponerlo:
 
 - **Con el instalador:** elige la carpeta de `tequila.exe`. Lo deja todo listo.
-- **Desde la pestaña Mods:** arrastra `Menyoo-ES-v1.0.0-Tequila.zip`. Después baja a Descargas el [ZIP oficial de Menyoo](https://github.com/joeplenty/menyoo-dx12/releases/latest), pulsa **Obtener el mapa del juego** en el menú y reinicia el juego. Así también se cambian los ajustes desde el lanzador.
+- **Desde la pestaña Mods:** arrastra [Menyoo-ES-v1.0.0-Tequila.zip](https://github.com/jgr-ry/menyo-edited-/raw/main/descargas/Menyoo-ES-v1.0.0-Tequila.zip). Después baja a Descargas el [ZIP oficial de Menyoo](https://github.com/joeplenty/menyoo-dx12/releases/latest), pulsa **Obtener el mapa del juego** en el menú y reinicia el juego. Así también se cambian los ajustes desde el lanzador.
 
 Qué tiene de específico:
 
