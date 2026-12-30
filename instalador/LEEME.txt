@@ -1,0 +1,34 @@
+﻿MENYOO EN ESPAÑOL
+=================
+
+Menú para el modo historia, sin conexión. No lleva ninguna función online.
+
+INSTALAR
+1. Extrae el ZIP entero en una carpeta normal (no lo abras desde dentro del ZIP).
+2. Cierra el juego y haz doble clic en Instalar.cmd.
+3. Pulsa 1 y elige la carpeta del programa con el que abres el juego.
+   No es la carpeta con los archivos .rpf del juego.
+4. La primera vez pedirá permiso para bajar el Menyoo oficial (github.com/joeplenty/menyoo-dx12).
+   Lo abre unos segundos y se cierra solo: de ahí saca el mapa de direcciones del juego.
+5. Abre el juego y pulsa F7, o RB + cruceta abajo con el mando.
+
+SI USAS TEQUILA
+Hay dos formas. Las dos lo dejan en la pestaña Mods de Tequila:
+- Instalar.cmd: elige la carpeta donde está tequila.exe. Lo hace todo.
+- O arrastra el ZIP que acaba en "-Tequila" a la pestaña Mods. Luego:
+  1. Baja a Descargas el ZIP oficial de github.com/joeplenty/menyoo-dx12.
+  2. En el juego, abre el menú y pulsa "Obtener el mapa del juego".
+  3. Cierra el juego y vuelve a abrirlo.
+F7 abre el menú y F2 va al destino marcado. Con el mando, RB (R1) + cruceta abajo.
+
+SI ALGO FALLA
+- El juego se ha actualizado y los trucos no van: Instalar.cmd, opción 2.
+- Tu PC no tiene internet: descarga tú el ZIP oficial y déjalo en Descargas; el instalador lo encuentra.
+- Falta un archivo: puede que el antivirus lo haya apartado. Las DLL no llevan firma digital.
+
+QUITARLO
+Instalar.cmd, opción 3. Vuelve a dejar lo que hubiera antes.
+
+Haz una copia de tu partida antes de usar los desbloqueos: quedan guardados en ella.
+
+Basado en Menyoo DX12 de joeplenty (licencia MIT, ver LICENSE).

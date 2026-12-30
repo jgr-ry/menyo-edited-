@@ -1,0 +1,15 @@
+[package]
+name = "exportador-mapa"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+description = "Plugin que pide a Menyoo DX12 su mapa de direcciones (SDK: lookup_rva) y lo guarda en rvas.json."
+
+[lib]
+name = "exportador_mapa"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+menyoo-plugin-sdk = { path = "../menyoo-plugin-sdk" }
